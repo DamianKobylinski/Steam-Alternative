@@ -13,7 +13,7 @@ let stripe: Stripe | null = null;
 function getStripe() {
   if (!stripe) {
     stripe = new Stripe(process.env.STRIPE_SECRET_KEY as string, {
-      apiVersion: "2026-10-28.endive",
+      apiVersion: "2026-12-16.endive",
     });
   }
   return stripe;
